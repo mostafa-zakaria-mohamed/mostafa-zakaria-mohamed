@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-banner.png" alt="Mostafa Zakaria GitHub Banner" width="100%">
+</p>
 # Hi, I'm Mostafa Zakaria 👋
 ### Design Engineer | UI/UX Designer & Full-Stack WordPress / Flutter Developer
 
